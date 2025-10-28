@@ -3,6 +3,10 @@ public class Main {
         Person n1 = new Person("Abdou");
         Person n2 = new Person("Aynou");
         Person n3 = new Person("Karim");
+
+        System.out.println("Id: " + n1.getId() + " Name: " + n1.getname());
+System.out.println("Id: " + n2.getId() + " Name: " + n2.getname());
+System.out.println("Id: " + n3.getId() + " Name: " + n3.getname());
     }
 }
 class Person {
