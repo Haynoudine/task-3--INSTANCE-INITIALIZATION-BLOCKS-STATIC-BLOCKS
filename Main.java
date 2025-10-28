@@ -4,5 +4,6 @@ public class Main {
     }
 }
 class Person {
-
+    public int id;
+    public String name;
 }
