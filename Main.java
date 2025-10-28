@@ -6,4 +6,8 @@ public class Main {
 class Person {
     public int id;
     public String name;
+    
+    public Person(String name) {
+        this.name = name;
+    }
 }
