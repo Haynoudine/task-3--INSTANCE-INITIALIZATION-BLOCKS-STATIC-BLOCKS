@@ -12,10 +12,7 @@ System.out.println("Id: " + n3.getId() + " Name: " + n3.getname());
 class Person {
     public int id;
     public String name;
-    
-    public void setName(String name) {
-    this.name = name;
-    }
+
     private static int counter = 0;
     {
         id = ++counter;
@@ -31,5 +28,14 @@ class Person {
 
     public String getname() {
         return name;
+    }  
+    
+    public void setName(String name) {
+    this.name = name;
+    }
+
+    @Override
+    public String toString() {
+    return "Id: " + id + " Name: " + name;
     }
 }
