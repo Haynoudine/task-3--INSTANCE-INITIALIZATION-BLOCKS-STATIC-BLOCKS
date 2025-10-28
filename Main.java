@@ -13,6 +13,9 @@ class Person {
     public int id;
     public String name;
     
+    public void setName(String name) {
+    this.name = name;
+    }
     private static int counter = 0;
     {
         id = ++counter;
