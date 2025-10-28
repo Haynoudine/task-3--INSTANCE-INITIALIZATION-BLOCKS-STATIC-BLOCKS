@@ -7,6 +7,11 @@ class Person {
     public int id;
     public String name;
     
+    private static int counter = 0;
+    {
+        id = ++counter;
+    }
+
     public Person(String name) {
         this.name = name;
     }
