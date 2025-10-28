@@ -15,4 +15,12 @@ class Person {
     public Person(String name) {
         this.name = name;
     }
+    
+    public int getId() {
+    return id;
+    }
+
+    public String getname() {
+        return name;
+    }
 }
